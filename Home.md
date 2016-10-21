@@ -5,7 +5,7 @@ The JP Morgan Project API can free the traders from doing the sell and buy manua
 
 
 
-Use Cases
+
 
 Link for Trello: https://trello.com/b/XaEPd1wf/jpmorganproject
 
