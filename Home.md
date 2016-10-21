@@ -6,11 +6,13 @@ The JP Morgan Project API can free the traders from doing the sell and buy manua
 
 ### **[User Stories](https://github.com/XucanWang/JPMorgan.wiki.git)**
 
-
-Link for Trello: https://trello.com/b/XaEPd1wf/jpmorganproject
+### **[Use Cases](https://github.com/XucanWang/JPMorgan.wiki.git)**
 
 According to the user stories and use cases, the corresponding CRC cards and class diagrams are listed as follow.
 
 ### CRC Cards
 
 ### Class Diagrams
+
+
+Link for Trello: https://trello.com/b/XaEPd1wf/jpmorganproject
