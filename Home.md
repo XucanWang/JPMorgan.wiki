@@ -4,7 +4,7 @@ Sitting in front of the desk all day with a bunch of paper work and answering nu
 The JP Morgan Project API can free the traders from doing the sell and buy manually but let the API automatically send request to the trading system to sell certain amount of shares during a fixed time period.
 
 
-### **[User Stories](https://github.com/XucanWang/JPMorgan.wiki.git)**
+### **[User Stories](https://github.com/XucanWang/JPMorgan/wiki/User-Stoies)**
 
 ### **[Use Cases](https://github.com/XucanWang/JPMorgan.wiki.git)**
 
