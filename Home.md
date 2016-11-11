@@ -12,7 +12,9 @@ According to the user stories and use cases, the corresponding CRC cards and cla
 
 ### **[CRC Cards](https://github.com/XucanWang/JPMorgan/wiki/CRC-Cards)**     
 
-### **[Class Diagrams](https://github.com/XucanWang/JPMorgan/wiki/Class-Diagrams)**
+### **[Class Diagrams](https://github.com/XucanWang/JPMorgan/wiki/Class-Diagrams)**       
+
+### **[Test Case](https://github.com/XucanWang/JPMorgan.wiki.git)**
 
 
 Link for Trello: https://trello.com/b/XaEPd1wf/jpmorganproject
