@@ -1,4 +1,4 @@
-Our team’s application is a stock trading application, named “Trade4U”. When a user visit the website, the first thing he can see is the introduction of “Trade4U” website. The user can click the tab, named “Team”, getting some brief information about our team. 
+Our team’s application is a stock trading application, named “Trade4U”. When a user visit the website, the first thing he can see is the introduction of “Trade4U” website. The user can click the “Team” tab, getting some brief information about our team. 
 
 On the top of homepage, there are 4 buttons – “Home”, “Contact Us”, “Login” and “SignUp”. The user click the “LogIn” button on the top right corner, a login window will pop up. The user has to input username and password to log in the system. If the username is wrong, it will still stay at the homepage, and show the error that “User name does not exist”. If the user inputs a right username with wrong password, there will be an error saying that “Invalid credentials. Please try again”. Then the user has to try again if he wants to complete a stock transaction. 
 
